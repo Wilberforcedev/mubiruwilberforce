@@ -38,3 +38,7 @@ Then open [http://localhost:8000](http://localhost:8000) in a browser. A local s
 ## Publish
 
 The site can be served by any static web host. For GitHub Pages, configure the repository’s Pages settings to publish from the `main` branch and the repository root. No build command is required.
+
+## Support the developer
+
+[Donate via Telegram](https://t.me/willinh023) · Message @willinh023 for donation details.
